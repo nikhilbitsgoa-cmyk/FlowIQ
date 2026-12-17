@@ -432,11 +432,10 @@ app = gr.TabbedInterface([
 app.launch(
     server_name="0.0.0.0",
     inbrowser=True,
-    favicon_path="AtriumLogo.ico",
+    favicon_path="FlowIQ_Logo.png",
     theme=gr.themes.Soft(
         primary_hue=gr.themes.colors.emerald,
         secondary_hue=gr.themes.colors.red,
         neutral_hue=gr.themes.colors.stone
     )
 )
-
