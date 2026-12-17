@@ -1,0 +1,6 @@
+Spec,Val,Unit
+v_max,6.0,m/s
+v_min,0.9,m/s
+disPr,0.9,Bar/100m
+sucPr,0.25,Bar/100m
+sucPrNBL,0.05,Bar/100m
